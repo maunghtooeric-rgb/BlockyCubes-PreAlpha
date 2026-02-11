@@ -1,0 +1,16 @@
+{
+"seed": 29984,
+"playerX": 11.201536,
+"playerY": 508.17773,
+"playerZ": -3.5,
+"playerYaw": -59.69995,
+"playerPitch": -75.54999,
+"timeOfDay": 0.3232639,
+"blockChanges": [
+	{
+		"x": 1,
+		"y": 74,
+		"z": -3
+	}
+]
+}

@@ -1,0 +1,84 @@
+﻿./gradlew.bat : 
+Exception in thread 
+"main" java.lang.NullP
+ointerException: 
+Cannot invoke "com.blo
+cky.cubes.render.SkyRe
+nderer.getSunHeight(fl
+oat)" because 
+"this.skyRenderer" is 
+null
+At line:1 char:1
++ ./gradlew.bat 
+lwjgl3:run > 
+run_log.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (Exception    
+ in th...nderer" i    
+s null:String) []    
+, RemoteException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+	at com.blocky.cubes.M
+ain.updateDayNightCycl
+e(Main.java:1040)
+	at com.blocky.cubes.M
+ain.render(Main.java:3
+66)
+	at com.badlogic.gdx.b
+ackends.lwjgl3.Lwjgl3W
+indow.update(Lwjgl3Win
+dow.java:435)
+	at com.badlogic.gdx.b
+ackends.lwjgl3.Lwjgl3A
+pplication.loop(Lwjgl3
+Application.java:181)
+	at com.badlogic.gdx.b
+ackends.lwjgl3.Lwjgl3A
+pplication.<init>(Lwjg
+l3Application.java:153
+)
+	at com.blocky.cubes.l
+wjgl3.Lwjgl3Launcher.c
+reateApplication(Lwjgl
+3Launcher.java:15)
+	at com.blocky.cubes.l
+wjgl3.Lwjgl3Launcher.m
+ain(Lwjgl3Launcher.jav
+a:11)
+
+FAILURE: Build failed 
+with an exception.
+
+* What went wrong:
+Execution failed for 
+task ':lwjgl3:run'.
+> Process 'command 'C:
+\Users\maung\.gradle\j
+dks\bellsoft-17-amd64-
+windows.2\bin\java.exe
+'' finished with 
+non-zero exit value 1
+
+* Try:
+> Run with 
+--stacktrace option 
+to get the stack 
+trace.
+> Run with --info or 
+--debug option to get 
+more log output.
+> Run with --scan to 
+generate a Build Scan 
+(powered by 
+Develocity).
+> Get more help at htt
+ps://help.gradle.org.
+
+BUILD FAILED in 18s

@@ -1,0 +1,222 @@
+﻿./gradlew : C:\Users\
+maung\Downloads\BC 1.
+0\core\src\main\java\
+com\blocky\cubes\Main
+.java:153: error: 
+cannot find symbol
+At line:1 char:1
++ ./gradlew build > 
+build_log.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: (C:\User   
+ s\maung\...not f    
+ind symbol:Strin    
+g) [], RemoteExc    
+eption
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
+    private 
+SceneAsset handAsset;
+            ^
+  symbol:   class 
+SceneAsset
+  location: class 
+Main
+C:\Users\maung\Downlo
+ads\BC 1.0\core\src\m
+ain\java\com\blocky\c
+ubes\Main.java:384: 
+error: cannot find 
+symbol
+                
+GLTFLoader loader = 
+new GLTFLoader();
+                ^
+  symbol:   class 
+GLTFLoader
+  location: class 
+Main
+C:\Users\maung\Downlo
+ads\BC 1.0\core\src\m
+ain\java\com\blocky\c
+ubes\Main.java:384: 
+error: cannot find 
+symbol
+                
+GLTFLoader loader = 
+new GLTFLoader();
+                     
+                   ^
+  symbol:   class 
+GLTFLoader
+  location: class 
+Main
+C:\Users\maung\Downlo
+ads\BC 1.0\core\src\m
+ain\java\com\blocky\c
+ubes\Main.java:411: 
+error: cannot find 
+symbol
+        Material mat 
+= new Material(Textur
+eAttribute.createDiff
+use(atlas));
+        ^
+  symbol:   class 
+Material
+  location: class 
+Main
+C:\Users\maung\Downlo
+ads\BC 1.0\core\src\m
+ain\java\com\blocky\c
+ubes\Main.java:411: 
+error: cannot find 
+symbol
+        Material mat 
+= new Material(Textur
+eAttribute.createDiff
+use(atlas));
+                     
+      ^
+  symbol:   class 
+Material
+  location: class 
+Main
+C:\Users\maung\Downlo
+ads\BC 1.0\core\src\m
+ain\java\com\blocky\c
+ubes\Main.java:412: 
+error: cannot find 
+symbol
+        
+MeshPartBuilder mpb 
+= modelBuilder.part("
+box", 
+GL20.GL_TRIANGLES, 
+        ^
+  symbol:   class 
+MeshPartBuilder
+  location: class 
+Main
+6 errors
+
+FAILURE: Build 
+failed with an 
+exception.
+
+* What went wrong:
+Execution failed for 
+task 
+':core:compileJava'.
+> Compilation 
+failed; see the 
+compiler output 
+below.
+  C:\Users\maung\Down
+loads\BC 1.0\core\src
+\main\java\com\blocky
+\cubes\Main.java:153:
+ error: cannot find 
+symbol
+      private 
+SceneAsset handAsset;
+              ^
+    symbol:   class 
+SceneAsset
+    location: class 
+Main
+  C:\Users\maung\Down
+loads\BC 1.0\core\src
+\main\java\com\blocky
+\cubes\Main.java:384:
+ error: cannot find 
+symbol
+                  
+GLTFLoader loader = 
+new GLTFLoader();
+                  ^
+    symbol:   class 
+GLTFLoader
+    location: class 
+Main
+  C:\Users\maung\Down
+loads\BC 1.0\core\src
+\main\java\com\blocky
+\cubes\Main.java:384:
+ error: cannot find 
+symbol
+                  
+GLTFLoader loader = 
+new GLTFLoader();
+                     
+                     
+^
+    symbol:   class 
+GLTFLoader
+    location: class 
+Main
+  C:\Users\maung\Down
+loads\BC 1.0\core\src
+\main\java\com\blocky
+\cubes\Main.java:411:
+ error: cannot find 
+symbol
+          Material 
+mat = new Material(Te
+xtureAttribute.create
+Diffuse(atlas));
+          ^
+    symbol:   class 
+Material
+    location: class 
+Main
+  C:\Users\maung\Down
+loads\BC 1.0\core\src
+\main\java\com\blocky
+\cubes\Main.java:411:
+ error: cannot find 
+symbol
+          Material 
+mat = new Material(Te
+xtureAttribute.create
+Diffuse(atlas));
+                     
+        ^
+    symbol:   class 
+Material
+    location: class 
+Main
+  C:\Users\maung\Down
+loads\BC 1.0\core\src
+\main\java\com\blocky
+\cubes\Main.java:412:
+ error: cannot find 
+symbol
+          
+MeshPartBuilder mpb 
+= modelBuilder.part("
+box", 
+GL20.GL_TRIANGLES, 
+          ^
+    symbol:   class 
+MeshPartBuilder
+    location: class 
+Main
+  6 errors
+
+* Try:
+> Check your code 
+and dependencies to 
+fix the compilation 
+error(s)
+> Run with --scan to 
+generate a Build 
+Scan (powered by 
+Develocity).
+
+BUILD FAILED in 26s
